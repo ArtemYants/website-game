@@ -1,0 +1,40 @@
+{%load static%}
+<!DOCTYPE html> 
+<html>
+    <head>
+        <title>
+            {{title}}
+        </title>
+        <link rel="stylesheet" href="{%static 'css/styles.css'%}">
+    </head>
+    <body>
+        <header>
+            <h1>{{title}}</h1>
+        </header>
+        <main>
+            <div class="games"> 
+            {%if page_object%}
+                {%for game in page_object%}
+                    <p>{{game.name}} - <a href="{%url 'gameid' game.id%}">View details</a></p>
+                {%empty%}
+                    <p>No games available</p>
+                {%endfor%}
+                <div class="paginator">
+                 {%if page_object.has_previous%}
+                        <a href="?page={{ page_object.previous_page_number }}"> <-- </a>
+                 {%endif%}
+                 <span>{{page_object.number}} of {{page_object.paginator.num_pages}}</span>
+                    {%if page_object.has_next%}
+                        <a href="?page={{ page_object.next_page_number }}"> --> </a>
+                    {%endif%}
+                </div>
+            {%else%}
+                <p>No games available</p>
+            {%endif%}
+            </div>
+        </main>
+        <footer>
+            <a class="my_button" href="{%url 'add_game'%}">Add game</a>
+        </footer>
+    </body>
+</html>

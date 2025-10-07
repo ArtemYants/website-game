@@ -1,0 +1,120 @@
+body
+{
+    background-color: black;
+    color: #F5F5DC;
+}
+
+h1
+{
+    text-align: center;
+    font-size: 50px;
+}
+
+.games
+{
+    border: 5px solid whitesmoke;
+    width: fit-content;
+    padding: 20px;
+    margin:0 auto;
+}
+.my_button
+{
+    text-decoration: none;
+    background-color: wheat; 
+    font-size: 20px;
+    padding: 5px;
+    border-radius: 10px;
+    color: blue;
+    border: 2px double blue;
+    display: inline-block;
+    transition: transform 0.2s ease, box-shadow 0.2s;
+}
+
+.my_button:hover
+{
+    transform: scale(1.05);
+    box-shadow: 0 0 4px  white;
+}
+
+.paginator
+{
+    text-align: center;
+    font-size: 16px;
+    background-color: white;
+    color: black;
+    width: fit-content;
+    margin: 0 auto;
+    border-radius: 15px;
+    padding: 10px;
+    border: 5px double blue;
+}
+
+.paginator a
+{
+    text-decoration: none;
+    transition: all 0.3s ease;
+    display: inline-block;
+
+}
+
+.paginator a:hover 
+{
+    transform: scale(1.15);
+}
+
+.games p a 
+{
+    text-decoration: none;
+    color: blue;
+    display: inline-block;
+    transition: 0.2s ease;
+    font-family: Gill Sans, sans-serif;
+}
+
+.games p a:hover 
+{
+    color: blueviolet;
+    transform: scale(1.03);
+    
+}
+
+form
+{
+    margin: 20px auto;
+    width: 200px;
+    display: block;
+    align-items: right;
+    padding: 20px;
+    background-color: blueviolet;
+    padding-bottom: 50px;
+}
+
+form label
+{
+    font-size: x-large;
+}
+
+form button
+{
+    float: right;
+    display: flex;
+    margin-top: 12px;
+}
+
+form input, form select
+{
+    width: 96.8%;
+    margin-bottom: 5px;
+}
+
+form input:focus, form select:focus
+{
+    border-color: blue;
+    outline: none;
+}
+
+form button:hover
+{
+    background-color: whitesmoke;
+    border-color: blueviolet;
+}

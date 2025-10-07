@@ -1,0 +1,18 @@
+{%load static%}
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>login</title>
+        <link rel="stylesheet" href="{%static 'css/styles.css'%}">
+    </head>
+    <body>
+        <h1>Log in</h1> 
+        <form method="post">
+        {%csrf_token%}
+        {{form.as_p}}
+        <button type="submit">Log in</button>
+        </form>
+        <h3>Not registered?</h3> 
+        <a class="my_button" href="{%url 'register'%}">Register</a>
+    </body>
+</html>
